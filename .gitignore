@@ -1,0 +1,9 @@
+# Local secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Generated / cache
+__pycache__/
+*.py[cod]
+*.tsv
